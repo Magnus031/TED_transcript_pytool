@@ -1,0 +1,8 @@
+# ignore some sensitive information
+cookies.txt
+
+# ignore for the pdf file
+*.pdf
+
+# ignore for all the /.vscode
+.vscode/
