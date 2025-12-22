@@ -1,10 +1,20 @@
 # ignore some sensitive information
 cookies.txt
 
-# ignore for the examply pdf file
-!test.pdf
+# ignore for the example pdf file in the transcripts folder
+/transcripts/*.pdf
+!transcripts/sample_video.pdf
+
+# ignore for the example md file in the transcripts folder
+/transcripts/*.md
+!transcripts/sample_video.md
 
 # ignore for all the /.vscode
 .vscode/
 
-# ignore for the test ttf
+# ignore the system file
+.DS_Store
+
+# ignore all the pycache files
+__pycache__/
+*.pyc

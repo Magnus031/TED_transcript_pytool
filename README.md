@@ -1,4 +1,4 @@
-# TED_transcript_pytool
+# TED_transcript_pytool🚀
 
 ## Description
 A Python tool to fetch transcripts from TED Talks and generate PDF files.
@@ -62,4 +62,6 @@ Then, place this `cookies.txt` file in the same directory as `main.py`.
 
 - [ ] Transform the full_text into formatted text
 
-- [ ] complete the README.md file with more details
+- [ ] Complete the README.md file with more details
+
+- [ ] Add an LLM function for summarizing articles 
