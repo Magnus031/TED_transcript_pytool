@@ -1,8 +1,10 @@
 # ignore some sensitive information
 cookies.txt
 
-# ignore for the pdf file
-*.pdf
+# ignore for the examply pdf file
+!test.pdf
 
 # ignore for all the /.vscode
 .vscode/
+
+# ignore for the test ttf
