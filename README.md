@@ -1,13 +1,43 @@
 # TED_transcript_pytool🚀
 
-## Description
+## 🛠 Description
 A Python tool to fetch transcripts from TED Talks and generate PDF files.
 
 **Now the script is able to fetch transcripts from YouTube videos using the YouTube API only with the full_text without any formatting**
 
+## 🛠 Features
+
+- **Smart Scraper**: Fetches subtitles bypassing bot detection via session cookies.
+- **AI Formatting**: Uses DeepSeek API to structure raw text into a professional Markdown document.
+- **Academic Export**: Generates both Markdown and typeset PDF with Unicode support.
+
+## 📦 Installation
+> Tips: I recommend using a virtual environment like `venv` or `conda` to manage dependencies. So that it will not affect your global Python environment.
+
+
+1. Clone the repository:
+```bash
+   git clone
+```
+2. Navigate to the project directory:
+```bash
+   cd TED_Project
+```
+3. Install the required packages:
+```bash
+    pip install -r requirements.txt
+```
+
+4. (Optional) If you want to use custom fonts, place your `.ttf` font files in the `fonts/` directory.
+5. **Make sure you have your YouTube cookies and DeepSeek API Key**. The related Deepseek API Key getting method can be found [here](https://api-docs.deepseek.com/zh-cn/)
+After you have obtained your DeepSeek API key, please add it into the `.env` file like this:
+```plaintext
+DEEPSEEK_API_KEY="your_deepseek_api_key_here"
+```
+
 ## How to Use
 
-TODO
+
 
 ## File Structure
 
@@ -23,9 +53,13 @@ TODO
 │   └── p2.png
 ├── README.md           
 ├── requirements.txt
+├── src
+│   ├── formatter.py        # script to format transcripts
+│   ├── generator.py        # script to generate files
+│   └── scraper.py         # script to scrape TED talks
 └── transcripts             # output directory for generated PDFs
     ├── TED_Transcript_g3CvsPAF3_0.pdf
-    └── test.pdf
+    └── sample_video.pdf
 
 ```
 
@@ -60,7 +94,7 @@ Then, place this `cookies.txt` file in the same directory as `main.py`.
 
 - [ ] Add support for custom fonts to handle special characters.
 
-- [ ] Transform the full_text into formatted text
+- [X] Transform the full_text into formatted text
 
 - [ ] Complete the README.md file with more details
 
