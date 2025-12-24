@@ -18,3 +18,11 @@ cookies.txt
 # ignore all the pycache files
 __pycache__/
 *.pyc
+
+
+# ignore my project documentaion folder
+/docs
+
+
+# ignore .idea folder
+.idea/

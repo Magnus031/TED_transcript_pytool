@@ -37,7 +37,6 @@ class TEDScraper:
             full_text = " ".join([snippet.text.replace('\n', ' ') for snippet in transcript])
             print(full_text)
             
-            # TODO we here will add a LLM to format the text better for reading.
             return full_text
         
         except Exception as e:
